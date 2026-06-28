@@ -19,6 +19,23 @@ A modern AI-powered chatbot built with **Python**, **Streamlit**, and **Google G
 * Google Gemini API
 * python-dotenv
 
+## 📸 Preview
+
+### 🏠 Home Page
+![Home](assets/HOME.png)
+
+### 💬 Chat Interface
+![Chat](assets/Response.png)
+
+### 🤖 AI Response
+![Response](assets/Response2.png)
+
+### 📖 Detailed Response
+![Response2](assets/Response3.png)
+
+### 📂 Sidebar
+![Sidebar](assets/Sidebar.png)
+
 ## 📁 Project Structure
 
 ```text
