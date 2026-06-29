@@ -2,6 +2,9 @@
 
 A modern AI-powered chatbot built with **Python**, **Streamlit**, and **Google Gemini 2.5 Flash API**. The application provides a clean and interactive interface where users can ask questions related to coding, studies, business, data analytics, and general topics.
 
+##🔗🌐 Live Demo
+https://multi-domain-chatbot-jygjpbmpvamtyczv3wpj9p.streamlit.app/
+
 ## ✨ Features
 
 * 🤖 Powered by Google Gemini 2.5 Flash
